@@ -5,4 +5,4 @@ This documentation is organized by the different folders of routes-
 * dining
 * facilities
 * feedback
-* waittimes
+* [waittimes](https://github.com/cornell-dti/campus-density-backend/wiki/waittimes)
